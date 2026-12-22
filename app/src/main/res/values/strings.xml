@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Mini Chat</string>
+    <string name="chat_title">Mini Chat</string>
+    <string name="chat_subtitle_online">Ravi • Offline Translation Ready</string>
+    <string name="chat_subtitle_offline">Predefined English ↔ Telugu</string>
+    <string name="input_placeholder">Type a message…</string>
+    <string name="action_send">Send message</string>
+    <string name="action_translate">Translate</string>
+    <string name="action_show_original">English</string>
+    <string name="action_switch_dark">Switch to dark theme</string>
+    <string name="action_switch_light">Switch to light theme</string>
+    <string name="avatar_ravi_cd">Ravi profile picture</string>
+    <string name="sender_ravi">Ravi</string>
+    <string name="sender_me">Me</string>
+    <string name="day_divider_today">Today</string>
+    <string name="translated_badge">తెలుగు</string>
+    <string name="scroll_to_latest_cd">Scroll to latest message</string>
+    <string name="message_count_format">%1$d messages</string>
+</resources>
